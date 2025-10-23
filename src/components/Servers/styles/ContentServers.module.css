@@ -1,0 +1,5 @@
+.servers {
+    flex-wrap: wrap;
+    display: flex;
+}
+

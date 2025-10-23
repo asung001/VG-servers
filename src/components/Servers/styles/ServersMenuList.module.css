@@ -1,0 +1,50 @@
+.server {
+    width: 225px;
+    height: 255px;
+    border-radius: 10px;
+    margin-left: 40px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.server:last-child {
+    margin-bottom: 110px;
+}
+
+.server__name {
+    font-family: "NunitoBold";
+    font-size: 24px;
+    position: absolute;
+}
+
+.server__players__online {
+    font-size: 12px;
+    position: absolute;
+    margin-top: 50px;
+}
+
+.server__ip {
+    font-size: 12px;
+    position: absolute;
+    margin-top: 50px;
+    cursor: pointer;
+}
+
+.server__image {
+    width: 500px;
+    height: 300px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s;
+    z-index: 0;
+    opacity: 0.6;
+
+}
+.server__image:hover {
+    opacity: 0.7;
+}

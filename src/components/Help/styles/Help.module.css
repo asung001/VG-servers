@@ -1,0 +1,13 @@
+.helps {
+    flex-wrap: wrap;
+    display: flex;
+    margin-top: 20px;
+}
+
+.help__item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 10px;
+}

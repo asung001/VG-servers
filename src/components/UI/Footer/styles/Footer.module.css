@@ -1,0 +1,37 @@
+.footer {
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 725px 0px 725px;
+    height: 50px;
+    align-items: center;
+    background-color: #000;
+    z-index: 1000000000;
+}
+
+.link {
+    font-size: 12px;
+    color: #858585;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.link__stick {
+    font-size: 16px;
+    cursor: default;
+    color: #858585;
+    user-select: none;
+    margin-left: 15px;
+}
+
+.link__icon {
+    font-size: 15px;
+    cursor: default;
+    color: #858585;
+    user-select: none;
+    margin-right: 6px;
+    cursor: pointer;
+}

@@ -1,0 +1,12 @@
+.commands {
+    flex-wrap: wrap;
+    display: flex;
+    margin-top: 20px;
+}
+
+.command {
+    width: 100%;
+    display: flex;
+    margin-bottom: 20px;
+    padding: 10px;
+}

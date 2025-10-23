@@ -1,0 +1,17 @@
+.players {
+    flex-wrap: wrap;
+    display: flex;
+    margin-top: 20px;
+}
+
+.input {
+    margin-top: 20px;
+    border: 1px solid #696868;
+    border-radius: 4px;
+    height: 25px;
+    width: 1284px;
+    margin-left: 41px;
+    background-color: #333;
+    outline: none;
+    padding: 1px 10px 1px 10px;
+}

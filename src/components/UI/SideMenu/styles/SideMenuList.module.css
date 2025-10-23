@@ -1,0 +1,37 @@
+.list__section {
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+  margin-left: 20px;
+  width: 100%;
+  height: 65px;
+}
+
+.list__section:Hover {
+    border-left: 5px solid #fff;
+    cursor: pointer;
+}
+
+.list__section__text {
+    font-size: 18px;
+    letter-spacing: 1px;
+    margin-left: 10px;
+}
+
+.list__section__active {
+  border-left: 5px solid #fff; 
+}
+
+
+.side__menu__icon {
+    margin-left: 20px;
+}

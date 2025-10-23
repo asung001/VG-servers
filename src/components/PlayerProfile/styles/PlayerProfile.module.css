@@ -1,0 +1,58 @@
+.player__items {
+    display: flex;
+    background-color: #000;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.player__item {
+    width: 100px;
+    height: 66px;
+    margin-left: 80px;
+}
+
+.leaderboard__player:last-child {
+    margin-bottom: 110px;
+}
+
+.player__place {
+    font-family: "NunitoBold";
+    font-size: 20px;
+    position: absolute;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.player__nickname {
+    font-size: 17px;
+    position: absolute;
+    margin-top: 50px;
+    color: #fff;
+}
+
+.player__image {
+    width: 164px;
+    height: 164px;
+    animation: colorShift 4s infinite;
+    border: 1px solid transparent;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+
+}
+
+@keyframes colorShift {
+    0% {
+        border-color: palevioletred;
+    }
+    25% {
+        border-color: blueviolet;
+    }
+    50% {
+        border-color: aqua;
+    }
+    75% {
+        border-color: blue;
+    }
+    100% {
+        border-color: palevioletred;
+    }
+}
